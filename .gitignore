@@ -1,0 +1,31 @@
+# XORAS Core .gitignore
+
+# Executables / Compiled binaries
+Source/xoras_hft_engine
+Source/xoras_hft_shm_engine
+Source/xoras_fpga_sim
+*.o
+*.out
+
+# Databases
+*.db
+*.db-journal
+
+# Logs
+*.log
+Source/archivist_err.log
+Source/archivist_out.log
+Source/sentinel_test.log
+Source/signal_test.log
+
+# Caches and Temp
+__pycache__/
+*.pyc
+.DS_Store
+
+# Behavioral Config (Strict Isolation)
+.agents/
+
+# Massive Binary Models & Blobs (Ollama/whisper registry)
+Source/whisper.cpp/
+
